@@ -1,6 +1,6 @@
 ﻿# Runner
 
-Local-first 5K coaching app. The UI is React + TypeScript. The local backend is Python + SQLite.
+Local-first 5K coaching app that I built in an afternoon because I don't want to pay for Runna. The UI is React + TypeScript. The local backend is Python + SQLite.
 
 ## Run Locally
 
