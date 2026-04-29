@@ -1,0 +1,10 @@
+﻿node_modules/
+dist/
+__pycache__/
+python/__pycache__/
+data/app.sqlite
+data/imports/*
+!data/imports/.gitkeep
+*.log
+.DS_Store
+
